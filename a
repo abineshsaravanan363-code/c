@@ -1,0 +1,154 @@
+#task 1(*)
+'''
+n=int(input("enter your number:"))
+t=n
+r=0
+while t>0:
+    d=t%10
+    r=r*10+d
+    t=t//10
+if r==n:
+    print("palindrome")
+else:
+    print("not palindrome")
+'''
+#task 1(**)
+'''
+word=input("enter your word:")
+if word[::-1]==word:
+    print("palindrome")
+else:
+    print("not palindrome")
+'''
+#task 3
+'''
+n=int(input("enter your number:"))
+t=n
+sums=0
+while t>0:
+    d=t%10
+    sums+=d
+    t=t//10
+if n%sums==0:
+    print("harshad number")
+else:
+    print("not a harshad number")
+    '''
+#task 4
+'''
+n=int(input("enter your number:"))
+t=n
+a=n
+c=0
+while t>0:
+    t//=10
+    c+=1
+print(c)
+sums=0
+while a>0:
+    d=a%10
+    sums+=d**c
+    a//=10
+if n==sums:
+    print("armstrong number")
+else:
+    print("not armstrong number")
+    '''
+#task 5
+'''
+n=int(input("enter your number:"))
+lim=int(n/2)+1
+for i in range(2,lim):
+    r=n%i
+    if r==0:
+        print(n,"not a prime number")
+else:
+    print(" prime number")
+    '''
+#task 6(*)
+'''
+n=int(input("enter your rows:"))
+for i in range(n):
+    for j in range(i,n):
+        print("",end=" ")
+    for k in range(i):
+        print("*",end=" ")
+    print()
+'''
+#task 6(**)
+'''
+n=int(input("enter your rows:"))
+for i in range(n):
+    for j in range(i):
+        print("",end=" ")
+    for k in range(i,n):
+        print("*",end=" ")
+    print()
+    '''
+#task 6(***)
+'''
+n=int(input("enter your rows:"))
+for i in range(n):
+    for k in range(i):
+        print("*",end=" ")
+    print()
+    '''
+# task 6(****)
+'''
+n=int(input("enter your rows:"))
+for i in range(n):
+    for j in range(i,n):
+        print(" ",end=" ")
+    for k in range(i):
+        print("*",end=" ")
+    print()
+    '''
+#task 6(*****)
+'''
+n=int(input("enter your rows:"))
+for i in range(n):
+    for j in range(i,n):
+        print("",end=" ")
+    for k in range(i):
+        print("*",end=" ")
+    print()
+for i in range(n):
+    for j in range(i):
+        print("",end=" ")
+    for k in range(i,n):
+        print("*",end=" ")
+    print()
+'''
+#task 7
+'''
+i=int(input("enter your no:"))
+pro=1
+while i>0:
+    pro*=i
+    i-=1
+print(pro)
+'''
+#task 2
+'''
+n=int(input("enter your no:"))
+a,b=0,1
+print("fibonacci series:")
+for i in range(n):
+    print(a,end=" ")
+    a,b=b,a+b
+'''
+#task 10
+n=5
+for i in range(n):
+    char=chr(65+i)
+    for j in range(i+1):
+        print(chr,end=" ")
+    print()
+
+
+
+
+
+
+
+
